@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TeachFlow - Classroom Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html">TeachFlow</a>
+    </div>
+    <div class="nav-links">
+      <a href="lesson.html" id="newLessonBtn">New Lesson</a>
+      <a href="output.html">Differentiated Lesson</a>
+      <a href="dashboard.html">Classroom</a>
+    </div>
+  </nav>
+
+  <!-- Classroom Dashboard -->
+  <main class="dashboard">
+    <h1>Classroom Dashboard</h1>
+
+    <div class="group-columns">
+      <div class="group-column" id="groupA">
+        <h2>Group A - Starter</h2>
+        <div class="lesson-list" id="groupAList"></div>
+      </div>
+
+      <div class="group-column" id="groupB">
+        <h2>Group B - On-Level</h2>
+        <div class="lesson-list" id="groupBList"></div>
+      </div>
+
+      <div class="group-column" id="groupC">
+        <h2>Group C - Advanced</h2>
+        <div class="lesson-list" id="groupCList"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

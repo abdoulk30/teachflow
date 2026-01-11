@@ -1,0 +1,316 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f7f9fc;
+  color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #ffffff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2a6df4;
+}
+
+.logo a {
+  text-decoration: none;
+  color: #2a6df4;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.logo a:hover {
+  color: #1f5be0;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #2a6df4;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #555;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 14px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.primary {
+  background-color: #2a6df4;
+  color: white;
+}
+
+.primary:hover {
+  background-color: #1f5be0;
+}
+
+.secondary {
+  border: 2px solid #2a6df4;
+  color: #2a6df4;
+}
+
+.secondary:hover {
+  background-color: #e8efff;
+}
+
+/* How It Works */
+.how-it-works {
+  background-color: #ffffff;
+  padding: 60px 20px;
+}
+
+.how-it-works h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.step {
+  background-color: #f7f9fc;
+  padding: 25px;
+  border-radius: 8px;
+  width: 260px;
+  text-align: center;
+}
+
+.step h3 {
+  margin-bottom: 10px;
+  color: #2a6df4;
+}
+
+
+
+/* Lesson Input Page */
+.lesson-input {
+  max-width: 700px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.lesson-input h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2a6df4;
+}
+
+.lesson-input label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: 500;
+}
+
+.lesson-input input,
+.lesson-input select,
+.lesson-input textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.lesson-input button {
+  width: 100%;
+  padding: 14px;
+  font-size: 1rem;
+  border-radius: 6px;
+}
+
+
+
+/* Differentiated Lesson Page */
+.differentiated-output {
+  max-width: 1000px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.lesson-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.lesson-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.lesson-card button {
+  margin-top: 20px; /* Add space above the button */
+}
+
+.lesson-card h2 {
+  color: #2a6df4;
+  margin-bottom: 15px;
+}
+
+.lesson-card p {
+  min-height: 120px;
+  color: #555;
+}
+
+.go-dashboard {
+  margin-top: 60px; /* Increased from 40px for more space below cards */
+  text-align: center; /* Keep button centered */
+}
+
+
+
+
+/* Classroom Dashboard */
+.dashboard {
+  max-width: 1200px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.group-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.group-column {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 30%;
+  min-width: 280px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.group-column h2 {
+  color: #2a6df4;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.lesson-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lesson-item {
+  background-color: #f7f9fc;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+
+/* Delete and Unassign Buttons */
+.delete-btn, .unassign-btn {
+  padding: 6px 12px;
+  margin-left: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #ff4d4f; /* red */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  height: 30px;
+  min-width: 100px;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.delete-btn:hover, .unassign-btn:hover {
+  background-color: #ff7875;
+  transform: scale(1.05);
+}
+
+/* Hero buttons container */
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Get Started + Try Demo row */
+.primary-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+/* Reset Demo Button */
+.reset-btn {
+  background-color: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background-color: #e5e7eb;
+}
+

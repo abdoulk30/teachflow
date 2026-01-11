@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TeachFlow - New Lesson</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+    <div class="logo">
+        <a href="index.html">TeachFlow</a>
+    </div>
+    <div class="nav-links">
+        <a href="lesson.html" id="newLessonBtn">New Lesson</a>
+        <a href="output.html">Differentiated Lesson</a>
+        <a href="dashboard.html">Classroom</a>
+    </div>
+    </nav>
+
+
+  <!-- Lesson Input Section -->
+  <main class="lesson-input">
+    <h1>Create a Lesson</h1>
+
+    <form id="lessonForm">
+      <label for="lessonTitle">Lesson Title:</label>
+      <input type="text" id="lessonTitle" placeholder="Enter lesson title" required />
+
+      <label for="subject">Subject:</label>
+      <select id="subject">
+        <option value="Math">Math</option>
+        <option value="Science">Science</option>
+        <option value="English">English</option>
+        <option value="History">History</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="grade">Grade:</label>
+      <select id="grade">
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+      </select>
+
+      <label for="lessonContent">Paste Your Lesson:</label>
+      <textarea id="lessonContent" rows="10" placeholder="Paste lesson content here..." required></textarea>
+
+      <button type="submit" class="btn primary">Generate Lessons</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

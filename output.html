@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TeachFlow - Differentiated Lesson</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html">TeachFlow</a>
+    </div>
+    <div class="nav-links">
+      <a href="lesson.html" id="newLessonBtn">New Lesson</a>
+      <a href="output.html">Differentiated Lesson</a>
+      <a href="dashboard.html">Classroom</a>
+    </div>
+  </nav>
+
+  <!-- Differentiated Lessons Section -->
+  <main class="differentiated-output">
+    <h1>Differentiated Lesson</h1>
+    <div class="lesson-cards">
+      <div class="lesson-card" id="starterCard">
+        <h2>Starter</h2>
+        <p id="starterContent"></p>
+        <button class="btn primary" onclick="assignGroup('A')">Assign to Group A</button>
+      </div>
+
+      <div class="lesson-card" id="onLevelCard">
+        <h2>On-Level</h2>
+        <p id="onLevelContent"></p>
+        <button class="btn primary" onclick="assignGroup('B')">Assign to Group B</button>
+      </div>
+
+      <div class="lesson-card" id="advancedCard">
+        <h2>Advanced</h2>
+        <p id="advancedContent"></p>
+        <button class="btn primary" onclick="assignGroup('C')">Assign to Group C</button>
+      </div>
+    </div>
+
+    <div class="go-dashboard">
+      <a href="dashboard.html" class="btn secondary">Go to Classroom Dashboard</a>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
